@@ -1,3 +1,3 @@
 From the Website-and-Backend directory
-`mvn clean`
-`mvn spring-boot:run`
+1. `mvn clean`
+2. `mvn spring-boot:run`
