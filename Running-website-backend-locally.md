@@ -4,10 +4,12 @@ From the Website-and-Backend directory
 
 
 Linda wrote a cool bash script:
-```#!/bin/bash
+```
+#!/bin/bash
 
 cd
 cd Path/To/Website-and-Backend
 export GOOGLE_APPLICATION_CREDENTIALS="/Full/Path/To/GOOGLE_APPLICATION_CREDENTIALS/file.json"
 mvn spring-boot:run
-open http://127.0.0.1:8080/```
+open http://127.0.0.1:8080/
+```
