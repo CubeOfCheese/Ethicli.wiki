@@ -29,7 +29,8 @@ In order to add new patterns in the future, use a tool like [https://regex101.co
 
 This tool does not provide an interface for removing or deleting entries, so in order to do that you have to manually edit the file `ethicli/.git/config`
 You'll find the entries in this format:
-```[secrets]
+```
+[secrets]
 	patterns = \\bprivate_key.*\\b
 	patterns = withUser\\(\"\\S*\"\\)
 	allowed = withUser\\(\"<username>\"\\)
