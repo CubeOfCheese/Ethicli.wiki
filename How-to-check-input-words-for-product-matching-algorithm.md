@@ -2,6 +2,7 @@ Follow these steps to see what words are being sent back to our product matching
 
 Go to a shopping page
 Open the console in Developer tools (command + option + i)
+
 Paste this code into the console
 ```
 var identifyProduct = function() {
@@ -17,5 +18,7 @@ var identifyProduct = function() {
 }
 ```
 Hit enter
+
 type identifyProduct()
+
 Hit enter
