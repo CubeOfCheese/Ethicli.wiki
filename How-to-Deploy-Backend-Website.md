@@ -5,6 +5,7 @@
 3. run `mvn package`
 4. `gcloud app deploy <target/Ethicli-X-X.jar> --appyaml="/Path/To/app.yaml"` where the Xs represent the current version number found in pom.xml
 The appyaml flag is necessary to specify the appengine configurations. The jar file omits app.yaml
+5. Create a new github release documenting any changes since the last release, including screenshots where necessary.
 
 To deploy without sending traffic to the new version:
 
