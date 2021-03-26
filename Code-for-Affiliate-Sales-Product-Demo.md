@@ -1,3 +1,4 @@
+Code to copy and paste for product demos
 demo-ad.js
 ```
 export const ads = [
